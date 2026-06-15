@@ -1,0 +1,6 @@
+{
+  "name": "Maths Adventure Game",
+  "description": "An engaging, highly interactive maths game covering all grade levels of curriculum where students can practice questions, earn points, unlock virtual shop items, fully build custom characters, and play three robust math mini-game challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
